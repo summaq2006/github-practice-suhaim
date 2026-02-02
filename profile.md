@@ -4,7 +4,7 @@
 - Core computer science concepts such as data structures, algorithms, and version control
 - Software development and understanding how applications are designed and built
 - Programming and problem-solving using logical and analytical thinking
-- Exploring how complex systems and technologies work together
+- Exploring how complex systems and technologies work together in real-world applications
 
 ## What I Hope to Learn From This Course
 - How Git and GitHub are used in real-world software development teams
